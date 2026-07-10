@@ -7,7 +7,7 @@
 
 - 📫 How to reach me **radhikasingla109@gmail.com**
 
-- 📄 Know about my experiences [I have a good command on HTML,CSS,JS,python,C](I have a good command on HTML,CSS,JS,python,C)
+- 📄 Know about my experiences. I have a good command on HTML,CSS,JS,python,C
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
